@@ -1,0 +1,19 @@
+# Deep Learning
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+
+# Computer Vision
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+
+# Utilities
+numpy>=1.24.0
+pillow>=10.0.0
+
+# ROS2 CV Bridge
+# Option 1: Clone from Git (Recommended for venv)
+#   Run: ./scripts/setup_cv_bridge.sh
+#
+# Option 2: Install from apt
+#   sudo apt install ros-jazzy-cv-bridge

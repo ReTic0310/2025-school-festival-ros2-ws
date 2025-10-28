@@ -1,0 +1,1 @@
+# MediaPipe Pose Detection Package

@@ -1,0 +1,14 @@
+name: ros2_ws
+language: mixed
+description: ROS 2 workspace with multiple interdependent packages.
+ignore:
+  - build/
+  - install/
+  - log/
+  - .vscode/
+  - .git/
+packages:
+  - src/crane_plus
+context:
+  - src/**/package.xml
+  - src/**/CMakeLists.txt

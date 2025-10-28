@@ -1,0 +1,284 @@
+# ================================
+# ROS2 TAO Workspace .gitignore
+# ================================
+
+# ================================
+# ROS2 Build Artifacts
+# ================================
+# Colcon build outputs
+build/
+install/
+log/
+
+# ROS workspace cache
+.colcon/
+
+# ================================
+# Python
+# ================================
+# Virtual environment
+.venv/
+venv/
+ENV/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+.Python
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IPython
+profile_default/
+ipython_config.py
+
+# ================================
+# Models & Large Files
+# ================================
+# Model files (heavy weights)
+models/videomae_v*/
+models/*/config.json
+models/*/preprocessor_config.json
+models/*/model.safetensors
+models/*/pytorch_model.bin
+models/*/trainer_state.json
+models/*/training_args.bin
+models/*/*.pth
+models/*/*.pt
+models/*/*.onnx
+models/*/*.pb
+
+# Keep models README for reproducibility
+!models/README.md
+
+# ROS bag files (recorded data)
+bag_files/
+*.bag
+*.db3
+rosbag2_*/
+
+# ================================
+# Security & Credentials
+# ================================
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.template
+
+# SSH keys
+*.key
+*.pem
+*.ppk
+id_rsa*
+id_ed25519*
+
+# API keys & credentials
+*credentials*
+*secrets*
+*password*
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# AWS
+.aws/
+
+# GCP
+*gcloud*
+*service-account*.json
+
+# ================================
+# IDE & Editors
+# ================================
+# VSCode
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+.vim/
+
+# Emacs
+\#*\#
+.\#*
+
+# ================================
+# OS Generated Files
+# ================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+.directory
+.Trash-*
+
+# ================================
+# Temporary & Cache Files
+# ================================
+*.tmp
+*.temp
+*.bak
+*.swp
+*.lock
+*~
+
+# Logs
+*.log
+logs/
+
+# ================================
+# Docker
+# ================================
+.dockerignore
+docker-compose.override.yml
+
+# ================================
+# ROS Specific
+# ================================
+# Parameter files with sensitive data
+*_secrets.yaml
+*_private.yaml
+
+# Dynamic reconfigure
+cfg/cpp/
+
+# ================================
+# Git & Version Control
+# ================================
+# Git backup files
+*.orig
+
+# ================================
+# Additional Project-Specific
+# ================================
+# Personal notes
+todo.md
+TODO.md
+
+# Conversion scripts (used only once during setup)
+convert_to_submodules.sh
+convert_to_normal_dirs.sh
+
+# Pretrained model downloads cache
+.cache/
+*.download
+
+# PyTorch hub cache
+.torch/
+torch_hub/
+
+# Hugging Face cache
+.huggingface/
+
+# Temporary video/image files
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.png
+*.jpg
+*.jpeg
+!docs/**/*.png
+!docs/**/*.jpg
+
+# Compiled C++
+*.o
+*.a
+*.la
+*.so.*
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# ================================
+# Project Documentation (KEEP)
+# ================================
+# Keep all documentation files
+!README.md
+!CLAUDE.md
+!AGENTS.md
+!RVM_MATTING_README.md
+!LICENSE
+!CONTRIBUTING.md
+!docs/
+
+# Keep launch files and configs
+!*.launch.py
+!*.launch
+!*.yaml
+!*.yml
+!*.urdf
+!*.xacro
+!*.rviz
+
+# Keep source code
+!src/
+
+# Keep scripts
+!*.sh
+
+# ================================
+# End of .gitignore
+# ================================

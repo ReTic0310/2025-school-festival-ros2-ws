@@ -1,0 +1,12 @@
+[submodule "src/crane_plus"]
+	path = src/crane_plus
+	url = https://github.com/rt-net/crane_plus.git
+	branch = jazzy
+[submodule "src/rtsp_camera"]
+	path = src/rtsp_camera
+	url = https://github.com/mzahana/rtsp_camera.git
+	branch = main
+[submodule "src/vision_opencv"]
+	path = src/vision_opencv
+	url = https://github.com/ros-perception/vision_opencv.git
+	branch = rolling

@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs",
+      "Bash(mkdir:*)",
+      "Bash(chmod:*)",
+      "Bash(source /home/ifl_admin/envscript/ros_tao_ws.sh)",
+      "Bash(ros2 topic:*)",
+      "Bash(colcon build:*)",
+      "Read(//home/ifl_admin/envscript/**)",
+      "Bash(cat:*)"
+    ],
+    "deny": [
+      "Bash(rm:*)",
+      "Bash(sudo:*)",
+      "Read(.env.*)"
+    ],
+    "ask": []
+  }
+}
